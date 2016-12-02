@@ -17,7 +17,14 @@ Please follow the steps below:
 6. Open the downloaded conversion script (step 4) in PDI
 7. Click the "Play button". This will read the CSV file, and store the contents in the postgreSQL database.
 
-## Step 3: Convert the clinical dataset into RDF
+## Step 3: Download and run BlazeGraph
+
+1. Download the latest version of Blazegraph from <https://sourceforge.net/projects/bigdata/files/latest/download>, and store it in c:\tmp\BlazeGraph\blazegraph.jar
+2. Download the other BlazeGraph configuration files from <https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/scripts/blazegraph>
+3. Run BlazeGraph by executing c:\tmp\BlazeGraph\run.bat. A local webpage should now be available at <http://localhost:9999/blazegraph>
+
+
+## Step 4: Convert the clinical dataset into RDF
 
 1. Download D2R from the [project website](https://github.com/downloads/d2rq/d2rq/d2rq-0.8.1.zip), and store it into c:\tmp\d2rq-0.8.1
 2. Download the contents from <https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/scripts/d2r>, and store it in c:\tmp\d2r\
