@@ -19,6 +19,8 @@ Please follow the steps below:
 
 ## Step 3: Convert the clinical dataset into RDF
 
-
+1. Download D2R from the [project website](https://github.com/downloads/d2rq/d2rq/d2rq-0.8.1.zip), and store it into c:\tmp\d2rq-0.8.1
+2. Download the contents from <https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/scripts/d2r>, and store it in c:\tmp\d2r\
+3. Run the conversion of database contents into RDF using the file c:\tmp\d2r\dump.bat. This file executes d2r using the registry_mapping.ttl conversion "script". The created triples are stored in output.ttl, and afterwards uploaded to a local BlazeGraph instance.
 
 To query the clinical data, please look at [section 4](queryClinicalData). To convert the DICOM metadata into RDF, please go to [section 2](conversionDicomMetadata).
