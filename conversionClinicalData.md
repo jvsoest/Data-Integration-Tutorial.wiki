@@ -6,7 +6,7 @@ Conversion of clinical data happens in several steps. These steps are described 
 The dataset we are working with, is a subset of the [THUNDER trial](https://clinicaltrials.gov/ct2/show/NCT00969657). The current subset contains 85 patients, with both clinical data and PET/CT scans at different timepoints (before, during and after radiotherapy).
 Please follow the steps below:
 
-1. Create folders C:\tmp\data
+1. Create the folder-tree C:\tmp\data
 2. Download the [csv data file](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/data/original/thunderSubSet.csv) and store in C:\tmp\data
 3. Download Pentaho Data Integration Community Edition [here](https://sourceforge.net/projects/pentaho/files/Data%20Integration/7.0/pdi-ce-7.0.0.0-25.zip/download), and extract it into C:\tmp\pdi
 4. Download the Pentaho conversion script [here](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/scripts/pentaho_conversion/csv_to_db.ktr)
