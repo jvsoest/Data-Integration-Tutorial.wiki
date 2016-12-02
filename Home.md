@@ -17,7 +17,7 @@ Please click the sections below to follow/perform the tutorial.
 
 The tutorial is divided into 7 sections:
 
-1. [Conversion of clinical data](conversionClinicalData.md)
+1. [Conversion of clinical data](conversionClinicalData)
 2. Conversion of DICOM metadata
 3. Calculation & storage of DICOM derived information
 4. Querying clinical data
