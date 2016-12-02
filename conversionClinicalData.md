@@ -2,7 +2,10 @@
 
 Conversion of clinical data happens in several steps. These steps are described below.
 
-## Step 1: Download dataset & install and run ETL tooling
+## Step 1: Configure postgreSQL
+After installing and starting the postgresql database service, please login to the server using the username and password "postgres", and create a new database called "thunder". Afterwards, use this database, and execute the create script in <https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/scripts/postgresql/createTable.sql>.
+
+## Step 2: Download dataset & install and run ETL tooling
 The dataset we are working with, is a subset of the [THUNDER trial](https://clinicaltrials.gov/ct2/show/NCT00969657). The current subset contains 85 patients, with both clinical data and PET/CT scans at different timepoints (before, during and after radiotherapy).
 Please follow the steps below:
 
@@ -14,7 +17,7 @@ Please follow the steps below:
 6. Open the downloaded conversion script (step 4) in PDI
 7. Click the "Play button". This will read the CSV file, and store the contents in the postgreSQL database.
 
-## Step 2: Convert the clinical dataset into RDF
+## Step 3: Convert the clinical dataset into RDF
 
 
 
