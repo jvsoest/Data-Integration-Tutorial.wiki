@@ -18,3 +18,5 @@ For this tutorial, we used a de-identified patient set of the THUNDER trial, and
 6. Go to the tab called "UPDATE"
 7. Enter the following command into the query textfield: ```LOAD <file:///C:/tmp/rdf/dicom.rdf>;```
 8. Click on the button "Update" at the bottom of the page, this will load the DICOM RDF data into a separate repository/namespace called "dicom"
+
+To calculate derived information from DICOM data, please go to the [next section](calculationDicomDerived). To perform queries on the clinical + dicom derived information, please go to section five.
