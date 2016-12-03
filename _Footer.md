@@ -1,0 +1,1 @@
+<img src="https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/cc_by-sa.png" width="100">
