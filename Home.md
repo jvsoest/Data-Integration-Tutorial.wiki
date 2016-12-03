@@ -26,4 +26,4 @@ The tutorial is divided into 7 sections:
 
 .After these sections regarding federation of vertically partitioned data, the final section describes horizontal federation.
 
-<img src="cc_by-sa.png" width="100">
+<img src="https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/cc_by-sa.png" width="100">
