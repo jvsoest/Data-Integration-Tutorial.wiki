@@ -25,3 +25,5 @@ The tutorial is divided into 7 sections:
 7. Querying Clinical + DICOM metadata + DICOM derived information
 
 .After these sections regarding federation of vertically partitioned data, the final section describes horizontal federation.
+
+<img src="cc_by-sa.png" width="100">
