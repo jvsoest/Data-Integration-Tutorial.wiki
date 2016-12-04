@@ -1,6 +1,6 @@
 # Querying Clinical + DICOM data
 
-This example continues on the (previous query step)[queryClinicalData] for clinical data. As explained in [step 2](conversionDicomMetadata), the data available is produced by the (Semantic Dicom application)[http://semantic-dicom.com/], and follows the (SeDI ontology)[http://bioportal.bioontology.org/ontologies/SEDI].
+This example continues on the (previous query step)[queryClinicalData] for clinical data. As explained in [step 2](conversionDicomMetadata), the data available is produced by the [Semantic Dicom application](http://semantic-dicom.com/), and follows the [SeDI ontology](http://bioportal.bioontology.org/ontologies/SEDI).
 
 ## Preparation: "unify" patient URIs
 As explained in [step 2](conversionDicomMetadata), DICOM stores information redundantly per slice of a scan. This also means that information in the higher abstractions (series/scan level, study/patient encounter, or patient level) _could_ differ between patients.
