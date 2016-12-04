@@ -15,7 +15,7 @@ In this example, we will choose the 2nd option, as this also solves our patient-
 2. Click on the tab "UPDATE", and copy-paste [this query](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/insertGenericPatient.sparql)
 3. Click update, patient IDs should now be generated.
 
-As the new patient URI is equal to the clinical data URI, our RDF endpoint and SPARQL query knows we are talking about the same resource (in this case, the same patient). Furthermore, because no study-related information is embedded in the URI, studies are linked to the same patient.
+As the new patient URI is equal to the clinical data URI, our RDF endpoint and SPARQL query knows we are talking about the same resource (in this case, the same patient). This new information is stored in a separate graph, which makes it possible to remove this context-specific information after we are done. Furthermore, because no study-related information is embedded in the patient URI, studies are linked to the same patient.
 
 ## Query clinical + dicom information
 
