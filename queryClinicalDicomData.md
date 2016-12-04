@@ -24,4 +24,11 @@ To query both clinical and DICOM data, perform the following steps:
 1. Click on the tab "NAMESPACES"
 2. Click on the link "Use" next to the namespace "kb"
 3. Click on the tab "QUERY"
-4. Copy-paste this query in the window, and click on "execute"
+4. Copy-paste [this query](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/queryClinicalDicomData.sparql) in the window, and click on "execute"
+
+This query added two prefixes to the query, and a SERVICE attribute which queried a remote SPARQL endpoint containing DICOM information. In this demo, we did run this endpoint on the same computer, however it is possible to distribute this on multiple machines in a network.
+The service attribute queried for all RTSTRUCT files (delineations on a CT scan), and did give back the 3D coordinates of the different delineations. Patients and clinical information is multiplied as multiple RTSTRUCT objects and delineations per RTSTRUCT file were available.
+
+These contour points, together with metadata form a CT scan, can be used to calculate e.g. volumes, maximum distances between and within an (organ/tumor) delineation. These derived variables are in some cases prognostic, and could be used in prediction models.
+
+This also brings us to step 6, in which we will add derived volumes to this query.
