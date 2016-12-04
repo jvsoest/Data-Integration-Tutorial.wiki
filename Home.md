@@ -20,8 +20,8 @@ The tutorial is divided into 7 sections:
 1. [Conversion of clinical data](conversionClinicalData)
 2. [Conversion of DICOM metadata](conversionDicomMetadata)
 3. [Calculation & storage of DICOM derived information](calculationDicomDerived)
-4. Querying clinical data
-6. Querying Clinical + DICOM metadata
-7. Querying Clinical + DICOM metadata + DICOM derived information
+4. [Querying clinical data](queryClinicalData)
+6. [Querying Clinical + DICOM metadata](queryClinicalDicomData)
+7. [Querying Clinical + DICOM metadata + DICOM derived information](queryClinicalDicomDerivedData)
 
 After these sections regarding federation of vertically partitioned data, the final section describes horizontal federation.
