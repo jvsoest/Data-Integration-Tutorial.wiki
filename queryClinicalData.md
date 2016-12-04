@@ -3,7 +3,7 @@
 After succesfully finishing step 1 of this tutorial, it is possible to query the clinical data converted into RDF.
 A visual representation of the clinical data structure is shown (here)[https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/figures/ROO_Data_Model.png]. Although our current example holds less variables, the overall structure is still relevant.
 
-An example query is [shown here](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/queryClinicalData.sparql). This query will also check for a relationship between the treatment (radiation therapy) and the disease (rectal cancer), as shown on line 15.
+An example query is [shown here](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/queryClinicalData.sparql). This query will also check for a relationship between the treatment (radiation therapy) and the disease (rectal cancer), as shown on [line 15](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/queryClinicalData.sparql#L15).
 Furthermore, all triple patterns to find a certain variable are grouped in curly brackets. This creates the opportunity to make some variables optional. For example, the following tripple patterns:
 
 ``` 
