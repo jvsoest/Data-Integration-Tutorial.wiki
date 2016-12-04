@@ -13,13 +13,13 @@ The take-home message from this script is that we can generate custom insertion 
 As calculation time would consume 1,5 hour, we pre-processed this data, and made it available as a release. Please follow the steps below to download & load this data locally.
 
 ## Steps to to load image derived information
-1. Download [this RDF file](https://github.com/jvsoest/Data-Integration-Tutorial/releases/download/dicom_1.0/dicom.rdf) to c:\tmp\rdf\derived.rdf
+1. Download [this turtle file](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/data/rdf/derived.ttl) to c:\tmp\rdf\derived.ttl
 2. Go to <http://localhost:9999/blazegraph> and click on the tab "NAMESPACES"
 3. At the bottom of the page, fill "derived" in the box, select mode: quads, and afterwards click on "create namespace"
 4. Click on the "create" button in the overlay window
 5. The table at the top of the screen shows a list of available namespaces, click on the link "Use" next to the namespace "derived".
 6. Go to the tab called "UPDATE"
-7. Enter the following command into the query textfield: ```LOAD <file:///C:/tmp/rdf/derived.rdf>;```
+7. Enter the following command into the query textfield: ```LOAD <file:///C:/tmp/rdf/derived.ttl>;```
 8. Click on the button "Update" at the bottom of the page, this will load the derived RDF data into a separate repository/namespace called "derived"
 
 ## Next steps
