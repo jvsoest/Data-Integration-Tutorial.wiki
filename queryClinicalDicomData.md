@@ -12,7 +12,7 @@ To circumvent some of these issues, the SeDI system creates patient instances at
 In this example, we will choose the 2nd option, as this also solves our patient-per-study issue. To execute this option, please perform the following steps:
 
 1. Click on the tab "NAMESPACES", and click the link "Use" next to the namespace name "dicom"
-2. Click on the tab "UPDATE", and copy-paste (this query)[https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/insertGenericPatient.sparql]
+2. Click on the tab "UPDATE", and copy-paste [this query](https://github.com/jvsoest/Data-Integration-Tutorial/blob/master/queries/insertGenericPatient.sparql)
 3. Click update, patient IDs should now be generated.
 
 As the new patient URI is equal to the clinical data URI, our RDF endpoint and SPARQL query knows we are talking about the same resource (in this case, the same patient). Furthermore, because no study-related information is embedded in the URI, studies are linked to the same patient.
