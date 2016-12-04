@@ -31,4 +31,4 @@ The service attribute queried for all RTSTRUCT files (delineations on a CT scan)
 
 These contour points, together with metadata form a CT scan, can be used to calculate e.g. volumes, maximum distances between and within an (organ/tumor) delineation. These derived variables are in some cases prognostic, and could be used in prediction models.
 
-This also brings us to step 6, in which we will add derived volumes to this query.
+This also brings us to [step 6](queryClinicalDicomDerivedData), in which we will add derived volumes to this query.
